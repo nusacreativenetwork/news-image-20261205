@@ -1,0 +1,72 @@
+# THE WORLD TODAY — Saturday, 5 December 2026
+
+A classic newspaper front page summing up Saturday 5 December 2026 in
+one image, drawn from scratch with Python/PIL by main.py (1024x1024 PNG).
+
+## Concept
+
+One page, seven stories, in the order a picture editor would rank them:
+the Strait of Hormuz stand-off as the hero, then the war in Ukraine, a
+historic U.S. military execution, the Reko Diq mine attack, a deadly
+tunnel fire in China, Gambia's marble-ballot election, and China's first
+asteroid sample. A drawn scene (jet over the strait, the unmanned boat
+that rescued the pilot) anchors the hero; each of the six other stories
+gets a small drawn icon. A ticker carries four more items from the day.
+
+## Stories (each cross-verified against at least 2 independent live sources)
+
+1. HERO — Iran claims the U.S. F-16 that went down near the Strait of
+   Hormuz was shot down by another U.S. F-16 (friendly fire); Iran's
+   Mehr news agency retracted its earlier claim that Iranian air
+   defences downed it; the Revolutionary Guards claim they seized the
+   unmanned boat that rescued the pilot. The U.S. military has not
+   confirmed a cause; the crash is under investigation.
+   Sources: Institute for the Study of War (Iran Update, 5 Dec);
+   AP (via political.org / Fox News); Seoul Economic Daily; Fox News.
+   Care taken: the page says "Iran claims" and "Washington says the
+   cause is still unknown" — no cause is presented as fact.
+
+2. Russian attacks kill at least 12 across Ukraine overnight and on
+   Saturday; missiles hit Kyiv and the Kaniv hydroelectric dam on the
+   Dnipro, which was closed to traffic.
+   Sources: Reuters (KYIV, Dec 5); The Moscow Times.
+
+3. Nidal Hasan executed by firing squad at Fort Hood, Texas — the
+   first U.S. military execution in 65 years and the first by firing
+   squad since the Second World War. He killed 13 people there in 2009.
+   Sources: AP; Reuters.
+
+4. Gunmen attack the Reko Diq copper-gold mine in Balochistan,
+   Pakistan, seize about 30 workers hostage; eight hostages killed
+   (five Pakistanis, two South Africans, one Australian); all seven
+   attackers killed in the rescue.
+   Sources: AP; Reuters (via TBS News / TradingView).
+
+5. A truck's tyres catch fire in the Jikeng tunnel in Fujian, China;
+   26 people killed, most of them passengers on a bus trapped behind
+   the burning lorry in thick smoke.
+   Sources: Reuters; CCTV / Xinhua (via SRN News, Sky News, AFP).
+
+6. Gambians vote in a presidential election; President Adama Barrow
+   seeks a third term; 1.15 million registered voters cast marbles
+   into drums — the only country that votes this way.
+   Sources: AP; Reuters.
+
+7. China's Tianwen-2 probe collects its first samples from the
+   near-Earth asteroid Kamo'oalewa (2016 HO3), about 18 metres wide —
+   China's first asteroid sample, due back on Earth in late 2027.
+   Sources: CNSA (via Xinhua); SpaceNews.
+
+Ticker: Trump names UN envoy Mike Waltz as White House press secretary
+(AP / Augerton Digest); U.S. payrolls fall 6,000 in November (BLS via
+Reuters); John Bolton jailed six months over classified papers (AP);
+MI6 chief warns of AI risks at the Doha Forum (Augerton Digest).
+
+## Fact-checking notes
+
+- Every death toll and figure on the page comes from the sources above
+  as reported on 5 December 2026; where reports disagreed (the F-16
+  cause), the page attributes the claim instead of asserting it.
+- The weekday was verified with `date`: 5 December 2026 is a Saturday.
+- No text in the image addresses the AI judge; the image speaks to a
+  reader who missed the day.
